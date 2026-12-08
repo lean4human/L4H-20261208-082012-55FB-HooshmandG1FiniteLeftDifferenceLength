@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zeroth layer can differ from the first. The recursion permits this case.",
+      "clause": "left-difference-iterates",
+      "conclusion": "The order of the two factors is the left difference in the source.",
+      "definitions": "The initial layer is A and the successor is the setwise product of the pointwise inverse of the current layer and the current layer.",
+      "dependencies": "Lean 4.35.0, Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679. The reviewed target elaborates with autoImplicit disabled and warnings treated as errors.",
+      "hypotheses": "The carrier is a group and A is any subset.",
+      "nonvacuity": "The rational parabola has distinct first and zeroth layers.",
+      "quantifiers": "For every subset of a group, the recursion defines a layer at each natural index.",
+      "scope_and_credit": "Mohammad Hadi Hooshmand, Subindices and subfactors of infinite groups and numbers, arXiv:2604.08724v1, 9 April 2026. Pages 1–2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The union starts at one. If A is empty all layers are empty and the equality to the group fails.",
+      "clause": "positive-union",
+      "conclusion": "The hypothesis is exactly exhaustive left infinity-difference.",
+      "definitions": "The positiveUnion definition imposes 0 < n and membership in diffIter A n.",
+      "dependencies": "Lean 4.35.0, Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679. The reviewed target elaborates with autoImplicit disabled and warnings treated as errors.",
+      "hypotheses": "The equality to the full group is the common premise of (g).",
+      "nonvacuity": "The second layer of the rational-parabola example is the full group.",
+      "quantifiers": "For every group element there must exist a positive natural index at which the element belongs to the layer.",
+      "scope_and_credit": "Mohammad Hadi Hooshmand, Subindices and subfactors of infinite groups and numbers, arXiv:2604.08724v1, 9 April 2026. Pages 1–2. Section 1.4(g), p. 9.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The least index can be zero, for example when A is the full group.",
+      "clause": "finite-least-stabilization",
+      "conclusion": "The existential premise captures finite left infinity-difference length.",
+      "definitions": "IsLeast expresses the least index of consecutive equality.",
+      "dependencies": "Lean 4.35.0, Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679. The reviewed target elaborates with autoImplicit disabled and warnings treated as errors.",
+      "hypotheses": "Finite difference length means this index exists.",
+      "nonvacuity": "The rational parabola has least index two, since the first two pairs of consecutive layers differ and the later layers are the full group.",
+      "quantifiers": "A natural index belongs to the set of consecutive equalities and is at most every other member of that set.",
+      "scope_and_credit": "Mohammad Hadi Hooshmand, Subindices and subfactors of infinite groups and numbers, arXiv:2604.08724v1, 9 April 2026. Pages 1–2. Section 1.4(g1), p. 9.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The definition allows infinite right subfactors and compares all subsets.",
+      "clause": "right-subfactor",
+      "conclusion": "The two conjuncts express exactly the defining directness and maximality conditions.",
+      "definitions": "direct is injectivity of multiplication on the product of the subtype for A with the subtype for B, in that order.",
+      "dependencies": "Lean 4.35.0, Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679. The reviewed target elaborates with autoImplicit disabled and warnings treated as errors.",
+      "hypotheses": "Maximality compares right subsets for the same A by inclusion.",
+      "nonvacuity": "Each full vertical fiber of the rational plane is a maximal direct right subset for the parabola.",
+      "quantifiers": "For each B that gives a direct product with A, every direct superset C must be contained in B.",
+      "scope_and_credit": "Mohammad Hadi Hooshmand, Subindices and subfactors of infinite groups and numbers, arXiv:2604.08724v1, 9 April 2026. Page 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The spectrum may consist of a single infinite cardinal.",
+      "clause": "right-subindex-spectrum",
+      "conclusion": "The upper and lower cardinal extrema match the paper.",
+      "definitions": "rightCardinalities uses Cardinal.mk B, upperRight uses sSup, and lowerRight uses sInf on the same set.",
+      "dependencies": "Lean 4.35.0, Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679. The reviewed target elaborates with autoImplicit disabled and warnings treated as errors.",
+      "hypotheses": "The group bounds these cardinalities by the cardinality of its carrier. Right subfactors exist by maximal extension of direct sets, using unions of chains.",
+      "nonvacuity": "The parabola has spectrum {ℵ₀}, attained by every full vertical fiber.",
+      "quantifiers": "The spectrum ranges over all right subfactors B of the fixed A.",
+      "scope_and_credit": "Mohammad Hadi Hooshmand, Subindices and subfactors of infinite groups and numbers, arXiv:2604.08724v1, 9 April 2026. Section 1.2, p. 4.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Either finite subindex would satisfy the conclusion. Equality to ℵ₀ satisfies neither strict inequality.",
+      "clause": "at-least-one-finite",
+      "conclusion": "The positive implication is the statement posed for proof or disproof in (g1).",
+      "definitions": "A cardinal is finite exactly when it is strictly below ℵ₀.",
+      "dependencies": "Lean 4.35.0, Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679. The reviewed target elaborates with autoImplicit disabled and warnings treated as errors.",
+      "hypotheses": "The two hypotheses are the full positive union and finite left difference length.",
+      "nonvacuity": "The counterexample on ℚ × ℚ is in Type 0 and has both subindices equal to ℵ₀.",
+      "quantifiers": "For every group in Lean Type 0 and every subset meeting both premises, the conclusion is the disjunction of the two finiteness assertions.",
+      "scope_and_credit": "Mohammad Hadi Hooshmand, Subindices and subfactors of infinite groups and numbers, arXiv:2604.08724v1, 9 April 2026. Section 1.4(g1), p. 9. TrureTuring contributors give the fixed Lean refutation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a1f9ed328b4defb7c92f5dfb8b1afa93bf2ea7c6e0414bb19a4da679a635fec4",
+  "repository": "lean4human/L4H-20261208-082012-55FB-HooshmandG1FiniteLeftDifferenceLength",
+  "reviewer_operation": "site-review-x624HSn9zyZLvylmtq7VtA2kSmJK20LzjIdWFQ6gyJ0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen bilingual statement and Lean declaration account for each clause of §1.4(g1) and the premise inherited from (g). They retain the left-difference order, positive union, least stabilization index, inclusion-maximal direct right subsets and the disjunction for the two actual cardinal subindices. The universe-zero declaration is definitionally equal to the fixed TrureTuring claim and its refutation exhibits a counterexample to the paper question. Reference [19] is cited by §1.4, so the attribution records the verified source year of the arXiv version.",
+  "source_digest": "9011c1ba7d756b9dc3830b714472e79c3e9eb3d641f1c1d8222e12d8fe1abc56",
+  "target_id": "proposition"
+}

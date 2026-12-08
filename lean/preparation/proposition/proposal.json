@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Put $D_0=A$, $D_{n+1}=D_n^{-1}D_n$, and $D_\\infty=\\bigcup_{n\\ge 1}D_n$.",
+      "id": "left-difference-iterates",
+      "lean_fragment": "Nat.rec A (fun _ S => S⁻¹ * S) n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$D_\\infty=G$",
+      "id": "positive-union",
+      "lean_fragment": "HooshmandG1.positiveUnion A = Set.univ →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The left difference length is the least $N\\in\\mathbb N$ with $D_N=D_{N+1}$, or is infinite if no such $N$ exists.",
+      "id": "finite-least-stabilization",
+      "lean_fragment": "(∃ n : ℕ, IsLeast\n      {k | HooshmandG1.diffIter A k = HooshmandG1.diffIter A (k + 1)} n) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A right subfactor for $A$ is an inclusion-maximal subset $B\\subseteq G$ such that $(a,b)\\mapsto ab$ on $A\\times B$ is injective.",
+      "id": "right-subfactor",
+      "lean_fragment": "HooshmandG1.direct A B ∧\n    ∀ C : Set G, B ⊆ C → HooshmandG1.direct A C → C ⊆ B",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The right upper and lower subindices $|G:A|^+$ and $|G:A|^-$ are the supremum and infimum, respectively, of $|B|$ over these right subfactors.",
+      "id": "right-subindex-spectrum",
+      "lean_fragment": "sSup (HooshmandG1.rightCardinalities A)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "must at least one of $|G:A|^+$ and $|G:A|^-$ be finite?",
+      "id": "at-least-one-finite",
+      "lean_fragment": "HooshmandG1.upperRight A < ℵ₀ ∨ HooshmandG1.lowerRight A < ℵ₀",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c3a89052e7b6cc1e36178c4fdc198a8c8a4fb08e",
+  "reading": {
+    "en": {
+      "contribution": "The target states the implication in §1.4(g1). The rational-parabola counterexample has least stabilization index two and every actual right subfactor is countably infinite.",
+      "credit": "Mohammad Hadi Hooshmand, Subindices and subfactors of infinite groups and numbers, arXiv:2604.08724v1, 9 April 2026. Hooshmand marks the question open in §1.4(g1). TrureTuring contributors formalized the refutation in D5.S3.Arith.Additive.HooshmandG1Refutation.result at 83f09341cbb0bcc9a12ebf34cc5329ef751faf20.",
+      "motivation": "Does exhausting a group after finitely many left-difference steps force a finite cardinal invariant of maximal direct right subsets?",
+      "statement": "Let $G$ be a group and $A\\subseteq G$. Put $D_0=A$, $D_{n+1}=D_n^{-1}D_n$, and $D_\\infty=\\bigcup_{n\\ge 1}D_n$. The left difference length is the least $N\\in\\mathbb N$ with $D_N=D_{N+1}$, or is infinite if no such $N$ exists.\n\nA right subfactor for $A$ is an inclusion-maximal subset $B\\subseteq G$ such that $(a,b)\\mapsto ab$ on $A\\times B$ is injective. The right upper and lower subindices $|G:A|^+$ and $|G:A|^-$ are the supremum and infimum, respectively, of $|B|$ over these right subfactors.\n\nIf $D_\\infty=G$ and the left difference length of $A$ is finite, must at least one of $|G:A|^+$ and $|G:A|^-$ be finite?",
+      "title": "Hooshmand’s §1.4(g1) on finite left difference length and right subindices"
+    },
+    "zh": {
+      "contribution": "目标表达 §1.4(g1) 的蕴含。有理抛物线反例的最小稳定指标为二，且每个实际右子因子均可数无限。",
+      "credit": "Mohammad Hadi Hooshmand 在 arXiv:2604.08724v1（2026 年 4 月 9 日）§1.4(g1) 将本题列为开放问题。TrureTuring 贡献者在固定提交 83f09341cbb0bcc9a12ebf34cc5329ef751faf20 的 D5.S3.Arith.Additive.HooshmandG1Refutation.result 给出形式化否证。",
+      "motivation": "左差迭代在有限步达到全群，是否迫使极大直积右侧子集的某个基数指标有限？",
+      "statement": "设 $G$ 为群，$A\\subseteq G$。令 $D_0=A$、$D_{n+1}=D_n^{-1}D_n$，并令 $D_\\infty=\\bigcup_{n\\ge 1}D_n$。左差长度是满足 $D_N=D_{N+1}$ 的最小 $N\\in\\mathbb N$。若不存在这样的 $N$，则长度为无穷。\n\n$A$ 的右子因子是使 $A\\times B$ 上的映射 $(a,b)\\mapsto ab$ 为单射的包含极大子集 $B\\subseteq G$。右上子指标 $|G:A|^+$ 和右下子指标 $|G:A|^-$ 分别是这些右子因子的基数 $|B|$ 的上确界与下确界。\n\n若 $D_\\infty=G$ 且 $A$ 的左差长度有限，$|G:A|^+$ 与 $|G:A|^-$ 是否至少有一个有限？",
+      "title": "Hooshmand §1.4(g1) 的有限左差长度与右子指标问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-082012-55FB-HooshmandG1FiniteLeftDifferenceLength",
+  "review_scope": {
+    "boundary_cases": "Zero is included among stabilization indices. Positive layers exclude D₀. The full-union premise forces nonemptiness of A.",
+    "correspondence": {
+      "conclusion": "The upper right subindex or the lower right subindex is strictly below ℵ₀.",
+      "correspondence": "The frozen manuscript and both published language fields specify the same implication, matching the frozen Lean declaration.",
+      "definitions": "Pages 1–2 give the left difference iteration, the positive union and the least stabilization index. Pages 1 and 4 give right subfactors and the two right cardinal subindices.",
+      "hypotheses": "The positive-iterate union is the full group and the least stabilization index exists as a natural number.",
+      "reviewer": "site-review-x624HSn9zyZLvylmtq7VtA2kSmJK20LzjIdWFQ6gyJ0",
+      "scope": "The formal carrier is in Lean Type 0. The refutation uses the countably infinite rational plane, which also supplies a counterexample to the unrestricted paper question. The adjacent (g2) and (g3) have their own conditions.",
+      "source_statement": "Mohammad Hadi Hooshmand, Subindices and subfactors of infinite groups and numbers, arXiv:2604.08724v1, 9 April 2026. Section 1.4(g1), p. 9, under the premise in (g)."
+    },
+    "dependencies": "Lean 4.35.0, Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679. The reviewed target elaborates with autoImplicit disabled and warnings treated as errors.",
+    "domains": "Groups on Lean Type 0 and arbitrary subsets. Natural numbers index the iterates and cardinals measure right subfactor sizes.",
+    "nonvacuity": "For A equal to the whole group the premises hold at index zero. The rational-parabola instance also meets both premises, with stabilization at two.",
+    "preparer": "site-publication-c3a89052e7b6cc1e36178c4fdc198a8c8a4fb08e",
+    "reviewer": "site-review-x624HSn9zyZLvylmtq7VtA2kSmJK20LzjIdWFQ6gyJ0",
+    "source_sha256": "9011c1ba7d756b9dc3830b714472e79c3e9eb3d641f1c1d8222e12d8fe1abc56",
+    "target_digest": "72ff3e913eea61d2fa939437731b59912d733b44f2d6329acd34e7b4b45fbd8c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Mohammad Hadi Hooshmand"
+    ],
+    "locator": "arXiv:2604.08724v1, §1.4(g1), p. 9, under the premise in (g). Definitions on pp. 1–2 and in §1.2, p. 4.",
+    "path": "README.md",
+    "prior_credit": "Mohammad Hadi Hooshmand states the question as open in arXiv:2604.08724v1. TrureTuring contributors formalized the rational-parabola counterexample in D5.S3.Arith.Additive.HooshmandG1Refutation.result. Its left difference length is two and both right subindices are countably infinite.",
+    "revision": "c3a89052e7b6cc1e36178c4fdc198a8c8a4fb08e",
+    "sha256": "9011c1ba7d756b9dc3830b714472e79c3e9eb3d641f1c1d8222e12d8fe1abc56"
+  },
+  "source_digest": "9011c1ba7d756b9dc3830b714472e79c3e9eb3d641f1c1d8222e12d8fe1abc56",
+  "sources": {
+    "README.md": {
+      "sha256": "9011c1ba7d756b9dc3830b714472e79c3e9eb3d641f1c1d8222e12d8fe1abc56"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.Group.Pointwise.Set.Basic\nimport Mathlib.SetTheory.Cardinal.Order\n\nopen scoped Pointwise\nopen Cardinal\n\nuniverse u\n\nvariable {G : Type u} [Group G]\n\n/-- The initial layer is A, and each successor takes the left difference set. -/\ndef HooshmandG1.diffIter (A : Set G) (n : ℕ) : Set G :=\n  Nat.rec A (fun _ S => S⁻¹ * S) n\n\n/-- The left infinity-difference set is the union over positive layers. -/\ndef HooshmandG1.positiveUnion (A : Set G) : Set G :=\n  {g | ∃ n : ℕ, 0 < n ∧ g ∈ HooshmandG1.diffIter A n}\n\n/-- Directness means that a product a * b determines the pair (a, b). -/\ndef HooshmandG1.direct (A B : Set G) : Prop :=\n  Function.Injective (fun p : A × B => (p.1 : G) * (p.2 : G))\n\n/-- A right subfactor is maximal under inclusion among direct right subsets. -/\ndef HooshmandG1.rightSubfactor (A B : Set G) : Prop :=\n  HooshmandG1.direct A B ∧\n    ∀ C : Set G, B ⊆ C → HooshmandG1.direct A C → C ⊆ B\n\ndef HooshmandG1.rightCardinalities (A : Set G) : Set Cardinal.{u} :=\n  {c | ∃ B : Set G, HooshmandG1.rightSubfactor A B ∧ Cardinal.mk B = c}\n\nnoncomputable def HooshmandG1.upperRight (A : Set G) : Cardinal.{u} :=\n  sSup (HooshmandG1.rightCardinalities A)\n\nnoncomputable def HooshmandG1.lowerRight (A : Set G) : Cardinal.{u} :=\n  sInf (HooshmandG1.rightCardinalities A)\n\n/-- Hooshmand §1.4(g1), stated for groups in Lean's universe zero. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (G : Type) [Group G] (A : Set G),\n    HooshmandG1.positiveUnion A = Set.univ →\n    (∃ n : ℕ, IsLeast\n      {k | HooshmandG1.diffIter A k = HooshmandG1.diffIter A (k + 1)} n) →\n    HooshmandG1.upperRight A < ℵ₀ ∨ HooshmandG1.lowerRight A < ℵ₀\n",
+    "state": "preparing",
+    "target_digest": "72ff3e913eea61d2fa939437731b59912d733b44f2d6329acd34e7b4b45fbd8c"
+  },
+  "target_id": "proposition"
+}
