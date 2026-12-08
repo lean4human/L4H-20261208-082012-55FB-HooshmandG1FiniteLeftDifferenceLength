@@ -24,6 +24,30 @@
           "value": "本题检验左差迭代在有限步内达到全群，是否对极大直积右侧子集的基数施加有限性约束。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero is included among stabilization indices. Positive layers exclude D₀. The full-union premise forces nonemptiness of A.",
+        "correspondence": {
+          "conclusion": "The upper right subindex or the lower right subindex is strictly below ℵ₀.",
+          "correspondence": "The frozen manuscript and both published language fields specify the same implication, matching the frozen Lean declaration.",
+          "definitions": "Pages 1–2 give the left difference iteration, the positive union and the least stabilization index. Pages 1 and 4 give right subfactors and the two right cardinal subindices.",
+          "hypotheses": "The positive-iterate union is the full group and the least stabilization index exists as a natural number.",
+          "reviewer": "site-review-x624HSn9zyZLvylmtq7VtA2kSmJK20LzjIdWFQ6gyJ0",
+          "scope": "The formal carrier is in Lean Type 0. The refutation uses the countably infinite rational plane, which also supplies a counterexample to the unrestricted paper question. The adjacent (g2) and (g3) have their own conditions.",
+          "source_statement": "Mohammad Hadi Hooshmand, Subindices and subfactors of infinite groups and numbers, arXiv:2604.08724v1, 9 April 2026. Section 1.4(g1), p. 9, under the premise in (g)."
+        },
+        "dependencies": "Lean 4.35.0, Mathlib revision 56a005855ea17e0b0958f73ec801ae140b0a1679. The reviewed target elaborates with autoImplicit disabled and warnings treated as errors.",
+        "domains": "Groups on Lean Type 0 and arbitrary subsets. Natural numbers index the iterates and cardinals measure right subfactor sizes.",
+        "evidence": {
+          "audit_sha256": "ccd05d7c31bfbf02dfaef36135ca2643f1b73dcccc32fc73884512fe657c1dcc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a1f9ed328b4defb7c92f5dfb8b1afa93bf2ea7c6e0414bb19a4da679a635fec4"
+        },
+        "nonvacuity": "For A equal to the whole group the premises hold at index zero. The rational-parabola instance also meets both premises, with stabilization at two.",
+        "preparer": "site-publication-c3a89052e7b6cc1e36178c4fdc198a8c8a4fb08e",
+        "reviewer": "site-review-x624HSn9zyZLvylmtq7VtA2kSmJK20LzjIdWFQ6gyJ0",
+        "source_sha256": "9011c1ba7d756b9dc3830b714472e79c3e9eb3d641f1c1d8222e12d8fe1abc56",
+        "target_digest": "72ff3e913eea61d2fa939437731b59912d733b44f2d6329acd34e7b4b45fbd8c"
+      },
       "source": {
         "authors": [
           "Mohammad Hadi Hooshmand"
@@ -34,7 +58,7 @@
         "revision": "c3a89052e7b6cc1e36178c4fdc198a8c8a4fb08e",
         "sha256": "9011c1ba7d756b9dc3830b714472e79c3e9eb3d641f1c1d8222e12d8fe1abc56"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "72ff3e913eea61d2fa939437731b59912d733b44f2d6329acd34e7b4b45fbd8c"
     }
   }
