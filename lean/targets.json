@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-082012-55FB-HooshmandG1FiniteLeftDifferenceLength",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a group and $A\\subseteq G$. Put $D_0=A$, $D_{n+1}=D_n^{-1}D_n$, and $D_\\infty=\\bigcup_{n\\ge 1}D_n$. The left difference length is the least $N\\in\\mathbb N$ with $D_N=D_{N+1}$, or is infinite if no such $N$ exists.\n\nA right subfactor for $A$ is an inclusion-maximal subset $B\\subseteq G$ such that $(a,b)\\mapsto ab$ on $A\\times B$ is injective. The right upper and lower subindices $|G:A|^+$ and $|G:A|^-$ are the supremum and infimum, respectively, of $|B|$ over these right subfactors.\n\nIf $D_\\infty=G$ and the left difference length of $A$ is finite, must at least one of $|G:A|^+$ and $|G:A|^-$ be finite?",
+          "title": "Hooshmand’s §1.4(g1) on finite left difference length and right subindices",
+          "value": "The question tests whether finitely many left difference iterations reaching the whole group impose any finiteness on the sizes of maximal direct right subsets."
+        },
+        "zh": {
+          "statement": "设 $G$ 为群，$A\\subseteq G$。令 $D_0=A$、$D_{n+1}=D_n^{-1}D_n$，并令 $D_\\infty=\\bigcup_{n\\ge 1}D_n$。左差长度是满足 $D_N=D_{N+1}$ 的最小 $N\\in\\mathbb N$。若不存在这样的 $N$，则长度为无穷。\n\n$A$ 的右子因子是使 $A\\times B$ 上的映射 $(a,b)\\mapsto ab$ 为单射的包含极大子集 $B\\subseteq G$。右上子指标 $|G:A|^+$ 和右下子指标 $|G:A|^-$ 分别是这些右子因子的基数 $|B|$ 的上确界与下确界。\n\n若 $D_\\infty=G$ 且 $A$ 的左差长度有限，$|G:A|^+$ 与 $|G:A|^-$ 是否至少有一个有限？",
+          "title": "Hooshmand §1.4(g1) 的有限左差长度与右子指标问题",
+          "value": "本题检验左差迭代在有限步内达到全群，是否对极大直积右侧子集的基数施加有限性约束。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mohammad Hadi Hooshmand"
+        ],
+        "locator": "arXiv:2604.08724v1, §1.4(g1), p. 9, under the premise in (g). Definitions on pp. 1–2 and in §1.2, p. 4.",
+        "path": "README.md",
+        "prior_credit": "Mohammad Hadi Hooshmand states the question as open in arXiv:2604.08724v1. TrureTuring contributors formalized the rational-parabola counterexample in D5.S3.Arith.Additive.HooshmandG1Refutation.result. Its left difference length is two and both right subindices are countably infinite.",
+        "revision": "c3a89052e7b6cc1e36178c4fdc198a8c8a4fb08e",
+        "sha256": "9011c1ba7d756b9dc3830b714472e79c3e9eb3d641f1c1d8222e12d8fe1abc56"
+      },
+      "state": "preparing",
+      "target_digest": "72ff3e913eea61d2fa939437731b59912d733b44f2d6329acd34e7b4b45fbd8c"
+    }
+  }
 }
